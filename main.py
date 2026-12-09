@@ -1,6 +1,6 @@
 import os
 
-ENTRY = "I apologize out loud to my phone when I drop it, then immediately check if anyone heard me apologize to my phone."
+ENTRY = "I apologize to my phone out loud when I drop it, then pretend I was on a call if anyone heard."
 
 def main():
     os.makedirs("/output", exist_ok=True)
